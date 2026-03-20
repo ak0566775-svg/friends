@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eid Mubarak 2026 | Muhammad Awais</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Montserrat:wght@300;400&display=swap');
+
+        :root {
+            --gold: #D4AF37;
+            --light-bg: #fdfaf1;
+            --dark-bg: #0d0d1a;
+            --cream: #fff5e6;
+            --deep-purple: #1a052e;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+            background-color: var(--dark-bg);
+        }
+
+        section {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        /* --- Background Effects --- */
+        
+        /* Lightning Effect */
+        .lightning-bolt {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: white;
+            opacity: 0;
+            pointer-events: none;
+            z-index: 10;
+            animation: lightning-flash 8s infinite;
+        }
+
+        @keyframes lightning-flash {
+            0%, 95%, 98%, 100% { opacity: 0; }
+            96% { opacity: 0.2; }
+            97% { opacity: 0.1; }
+            99% { opacity: 0.3; }
+        }
+
+        /* Twinkling Stars */
+        .stars {
+            position: absolute;
+            width: 2px; height: 2px;
+            background: white;
+            border-radius: 50%;
+            box-shadow: 10vw 20vh 2px white, 30vw 10vh 2px white, 50vw 40vh 2px white, 70vw 15vh 2px white, 90vw 50vh 2px white, 20vw 80vh 2px white, 40vw 90vh 2px white, 60vw 70vh 2px white, 80vw 85vh 2px white;
+            animation: twinkle 3s infinite alternate;
+        }
+
+        @keyframes twinkle {
+            from { opacity: 0.3; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1.2); }
+        }
+
+        /* Crescent Moon */
+        .moon {
+            position: absolute;
+            top: 50px;
+            right: 50px;
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            box-shadow: 15px 15px 0 0 var(--gold);
+            filter: drop-shadow(0 0 10px var(--gold));
+            animation: float 4s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        /* --- Themes --- */
+
+        .light-mode {
+            background: var(--light-bg);
+            color: #333;
+            background-image: radial-gradient(circle at 50% 50%, #fffcf5 0%, #fdfaf1 100%);
+        }
+
+        .dark-mode {
+            background: var(--dark-bg);
+            color: #fff;
+            background-image: linear-gradient(135deg, #0d0d1a 0%, #1a052e 100%);
+        }
+
+        .mixed-mode {
+            background: linear-gradient(45deg, #1a052e, #fdfaf1);
+            color: white;
+        }
+
+        /* Islamic Geometric Pattern Subtle Overlay */
+        .pattern {
+            position: absolute;
+            opacity: 0.05;
+            width: 100%; height: 100%;
+            background-image: repeating-conic-gradient(from 0deg, transparent 0deg 30deg, #D4AF37 30deg 60deg);
+            background-size: 100px 100px;
+            pointer-events: none;
+        }
+
+        /* --- Typography --- */
+
+        h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: clamp(3rem, 10vw, 6rem);
+            margin-bottom: 10px;
+            color: var(--gold);
+            text-shadow: 0 0 20px rgba(212, 175, 55, 0.5);
+            animation: fadeInDown 1.5s ease-out;
+        }
+
+        h2 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(1.5rem, 5vw, 3rem);
+            margin-bottom: 20px;
+            letter-spacing: 3px;
+            animation: fadeInUp 1.5s ease-out;
+        }
+
+        p {
+            font-size: clamp(1rem, 3vw, 1.2rem);
+            max-width: 600px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            animation: fadeIn 2s ease-in;
+        }
+
+        /* --- Animations --- */
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(50px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .glow-text {
+            color: var(--gold);
+            text-shadow: 0 0 10px var(--gold);
+            animation: pulse-glow 2s infinite;
+        }
+
+        @keyframes pulse-glow {
+            0%, 100% { text-shadow: 0 0 10px var(--gold); }
+            50% { text-shadow: 0 0 25px var(--gold), 0 0 40px gold; }
+        }
+
+        /* --- Buttons --- */
+
+        .nav-btn {
+            display: inline-block;
+            padding: 12px 30px;
+            text-decoration: none;
+            border: 2px solid var(--gold);
+            color: var(--gold);
+            font-family: 'Cinzel', serif;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.4s;
+            background: transparent;
+            cursor: pointer;
+            border-radius: 50px;
+            margin: 10px;
+        }
+
+        .nav-btn:hover {
+            background: var(--gold);
+            color: white;
+            box-shadow: 0 0 20px var(--gold);
+            transform: scale(1.05);
+        }
+
+        .btn-container {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        /* --- Page Transitions --- */
+        .page-transition {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            height: 50px;
+            background: linear-gradient(to top, rgba(212, 175, 55, 0.2), transparent);
+        }
+
+        /* Responsive Fixes */
+        @media (max-width: 600px) {
+            h1 { font-size: 3.5rem; }
+            .moon { width: 50px; height: 50px; top: 20px; right: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- LIGHTNING LAYER (Appears globally) -->
+    <div class="lightning-bolt"></div>
+
+    <!-- PAGE 1: GRAND OPENING -->
+    <section id="home" class="light-mode">
+        <div class="pattern"></div>
+        <h1>Eid Mubarak 2026 ✨</h1>
+        <h2>To My Amazing Friends</h2>
+        <p>Arslan • Ammad • Abubakar • Ali Raza • Hadi</p>
+        <div class="glow-text" style="font-weight: bold; margin-bottom: 20px;">A journey of brotherhood and joy</div>
+        <a href="#arslan" class="nav-btn">Enter the Journey</a>
+        <div class="page-transition"></div>
+    </section>
+
+    <!-- PAGE 2: ARSLAN -->
+    <section id="arslan" class="dark-mode">
+        <div class="stars"></div>
+        <div class="moon"></div>
+        <h2>For Arslan</h2>
+        <p>To a friend who leads with heart and stands by his brothers. May this Eid bring you the success and happiness you deserve. Thank you for the great college memories!</p>
+        <div class="btn-container">
+            <a href="#home" class="nav-btn">Back</a>
+            <a href="#ammad" class="nav-btn">Next: Ammad</a>
+        </div>
+    </section>
+
+    <!-- PAGE 3: AMMAD -->
+    <section id="ammad" class="light-mode">
+        <div class="pattern"></div>
+        <h2 class="glow-text">For Ammad</h2>
+        <p>Your kindness and calm nature make every day better. May your life be filled with the "Noor" of this blessed day. Eid Mubarak, my friend!</p>
+        <div class="btn-container">
+            <a href="#arslan" class="nav-btn">Back</a>
+            <a href="#abubakar" class="nav-btn">Next: Abubakar</a>
+        </div>
+    </section>
+
+    <!-- PAGE 4: ABUBAKAR -->
+    <section id="abubakar" class="dark-mode">
+        <div class="stars"></div>
+        <div class="moon" style="box-shadow: 15px 15px 0 0 #e0e0e0;"></div>
+        <h2>For Abubakar</h2>
+        <p>A true brother in every sense. Your loyalty and friendship are gems I cherish. I hope this Eid marks the beginning of your most prosperous year yet.</p>
+        <div class="btn-container">
+            <a href="#ammad" class="nav-btn">Back</a>
+            <a href="#aliraza" class="nav-btn">Next: Ali Raza</a>
+        </div>
+    </section>
+
+    <!-- PAGE 5: ALI RAZA -->
+    <section id="aliraza" class="light-mode">
+        <div class="pattern"></div>
+        <h2 style="color: #4a0e0e;">For Ali Raza</h2>
+        <p>Your respect and emotional depth are what make our bond special. May Allah bless you with immense peace and endless joy this Eid. Stay blessed!</p>
+        <div class="btn-container">
+            <a href="#abubakar" class="nav-btn">Back</a>
+            <a href="#hadi" class="nav-btn">Next: Hadi</a>
+        </div>
+    </section>
+
+    <!-- PAGE 6: HADI -->
+    <section id="hadi" class="dark-mode">
+        <div class="stars"></div>
+        <div class="moon"></div>
+        <h2>For Hadi</h2>
+        <p>The life of the group! Your energy is infectious. May your Eid be as bright and fun as your personality. Keep spreading smiles, brother!</p>
+        <div class="btn-container">
+            <a href="#aliraza" class="nav-btn">Back</a>
+            <a href="#final" class="nav-btn">Final Message</a>
+        </div>
+    </section>
+
+    <!-- PAGE 7: FINAL PAGE -->
+    <section id="final" class="mixed-mode" style="background: linear-gradient(135deg, #0d0d1a 0%, #d4af37 100%);">
+        <div class="stars"></div>
+        <h1>Eid Mubarak 2026</h1>
+        <p style="font-weight: bold; font-size: 1.5rem;">To all my brothers ❤️</p>
+        <p>May our college bond stay strong forever. No matter where life takes us, we will always be the best team. Enjoy the festivities to the fullest!</p>
+        
+        <div style="margin-top: 30px;">
+            <p style="font-family: 'Cinzel', serif; letter-spacing: 5px; opacity: 0.8;">With Love,</p>
+            <h2 class="glow-text" style="font-size: 2.5rem;">Muhammad Awais</h2>
+        </div>
+
+        <a href="#home" class="nav-btn">Restart Journey</a>
+    </section>
+
+    <script>
+        // Minimal JS for additional smoothness if needed, though anchor links handle most of it.
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
